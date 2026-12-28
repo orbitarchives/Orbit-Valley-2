@@ -1,5 +1,7 @@
-# ORBIT VALLEY 2
+# ORBIT VALLEY — Free Wallpapers
 
-Orbit Valley by Srijon Ghosh — charcoal portraits, pastel watercolours, original comics, a web game, OrbitAi, and a free full-resolution wallpaper library.
+18 original Orbit Valley phone wallpapers by Srijon Ghosh, free to download in full resolution (1290 × 2796). No watermark, no sign-up — free for personal use.
+
+Live: https://orbitarchives.github.io/Orbit-Valley-2/
 
 Written & Designed by Srijon Ghosh.
